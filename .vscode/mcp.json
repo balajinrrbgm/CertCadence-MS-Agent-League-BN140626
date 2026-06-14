@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "certcadence": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/CertCadence/.venv/Scripts/python.exe",
+      "args": ["-m", "certcadence.mcp_server"],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/CertCadence/src"
+      }
+    }
+  }
+}

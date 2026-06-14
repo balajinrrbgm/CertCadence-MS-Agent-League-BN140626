@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "description": "SYNTHETIC work-activity signals (the Work IQ context layer). Aggregated, non-PII cadence signals only. For demonstration only.",
+    "synthetic": true
+  },
+  "signals": [
+    { "employee_id": "EMP-001", "team_id": "TEAM-A", "meeting_hours_per_week": 22, "focus_hours_per_week": 10, "preferred_learning_slot": "Morning",   "timezone": "UTC-08", "after_hours_activity": "low",    "busiest_days": ["Mon", "Tue"] },
+    { "employee_id": "EMP-002", "team_id": "TEAM-A", "meeting_hours_per_week": 15, "focus_hours_per_week": 18, "preferred_learning_slot": "Afternoon", "timezone": "UTC-08", "after_hours_activity": "medium", "busiest_days": ["Wed"] },
+    { "employee_id": "EMP-003", "team_id": "TEAM-B", "meeting_hours_per_week": 12, "focus_hours_per_week": 20, "preferred_learning_slot": "Morning",   "timezone": "UTC+00", "after_hours_activity": "low",    "busiest_days": ["Thu"] },
+    { "employee_id": "EMP-004", "team_id": "TEAM-A", "meeting_hours_per_week": 28, "focus_hours_per_week": 6,  "preferred_learning_slot": "Evening",   "timezone": "UTC-05", "after_hours_activity": "high",   "busiest_days": ["Mon", "Tue", "Wed", "Thu"] },
+    { "employee_id": "EMP-005", "team_id": "TEAM-B", "meeting_hours_per_week": 18, "focus_hours_per_week": 14, "preferred_learning_slot": "Afternoon", "timezone": "UTC+01", "after_hours_activity": "medium", "busiest_days": ["Tue", "Fri"] },
+    { "employee_id": "EMP-006", "team_id": "TEAM-B", "meeting_hours_per_week": 10, "focus_hours_per_week": 22, "preferred_learning_slot": "Morning",   "timezone": "UTC+00", "after_hours_activity": "low",    "busiest_days": ["Mon"] },
+    { "employee_id": "EMP-007", "team_id": "TEAM-C", "meeting_hours_per_week": 31, "focus_hours_per_week": 4,  "preferred_learning_slot": "Evening",   "timezone": "UTC+05", "after_hours_activity": "high",   "busiest_days": ["Mon", "Tue", "Wed", "Thu", "Fri"] },
+    { "employee_id": "EMP-008", "team_id": "TEAM-C", "meeting_hours_per_week": 16, "focus_hours_per_week": 16, "preferred_learning_slot": "Afternoon", "timezone": "UTC+05", "after_hours_activity": "low",    "busiest_days": ["Wed", "Thu"] }
+  ]
+}

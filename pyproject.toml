@@ -1,0 +1,21 @@
+[project]
+name = "certcadence"
+version = "1.0.0"
+description = "Multi-agent enterprise certification-readiness orchestrator (Microsoft Agents League — Reasoning Agents track)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+certcadence = "certcadence.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

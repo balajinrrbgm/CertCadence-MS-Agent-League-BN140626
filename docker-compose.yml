@@ -1,0 +1,14 @@
+# syntax: docker-compose
+# Local one-command run of CertCadence (offline mode by default).
+# To enable LIVE Foundry mode, populate a .env file (see .env.example).
+services:
+  certcadence:
+    build: .
+    image: certcadence:latest
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    environment:
+      CERTCADENCE_PORT: "8080"
+    restart: unless-stopped

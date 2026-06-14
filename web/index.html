@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CertCadence — Reasoning Agents Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◆</span>
+      <div>
+        <h1>CertCadence</h1>
+        <p class="tagline">Multi-agent certification-readiness orchestrator</p>
+      </div>
+    </div>
+    <div class="caps" id="caps"><span class="pill pill-muted">loading…</span></div>
+  </header>
+
+  <main class="layout">
+    <!-- Control panel -->
+    <section class="panel control">
+      <h2>Run the agents</h2>
+      <label>Learner
+        <select id="learner"></select>
+      </label>
+      <label>Focus topics <span class="hint">(optional)</span>
+        <input id="topics" type="text" placeholder="e.g. Azure Functions, Storage" />
+      </label>
+      <label>Manager view — team
+        <select id="team"><option value="">(auto: learner's team)</option></select>
+      </label>
+      <button id="run">▶ Orchestrate</button>
+      <p class="synthetic-note">All data is <strong>synthetic</strong> — fabricated IDs only, no PII.</p>
+
+      <div class="pipeline">
+        <h3>Reasoning pipeline</h3>
+        <ol id="pipeline">
+          <li data-k="plan">Plan</li>
+          <li data-k="curator">Learning Path Curator · Foundry IQ</li>
+          <li data-k="fabric">Fabric IQ · semantic readiness</li>
+          <li data-k="work">Work IQ · capacity</li>
+          <li data-k="plan2">Study Plan Generator</li>
+          <li data-k="engage">Engagement Agent</li>
+          <li data-k="assess">Assessment Agent</li>
+          <li data-k="critic">Critic · verify</li>
+          <li data-k="route">Route · advance / loop</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="results" id="results">
+      <div class="empty" id="empty">
+        <p>Select a learner and press <strong>Orchestrate</strong> to watch the agents reason.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

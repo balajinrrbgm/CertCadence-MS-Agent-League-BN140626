@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "description": "SYNTHETIC Fabric IQ semantic-model seed. Defines the ontology (entities, relationships, rules) the Study Plan + Manager Insights agents reason over. For demonstration only.",
+    "synthetic": true
+  },
+  "ontology": {
+    "entities": ["Learner", "Role", "Certification", "Skill", "StudyPlan", "ReadinessScore", "Team"],
+    "relationships": [
+      { "from": "Learner", "verb": "holds", "to": "Role" },
+      { "from": "Role", "verb": "requires", "to": "Certification" },
+      { "from": "Certification", "verb": "covers", "to": "Skill" },
+      { "from": "Learner", "verb": "follows", "to": "StudyPlan" },
+      { "from": "Learner", "verb": "belongs_to", "to": "Team" }
+    ],
+    "rules": [
+      { "id": "R1", "name": "pass_threshold",       "expr": "practice_score_avg >= 75", "rationale": "Learners above 75% practice score show stronger certification outcomes." },
+      { "id": "R2", "name": "min_study_hours",      "expr": "hours_studied >= recommended_hours * 0.8", "rationale": "At least 80% of recommended hours correlates with readiness." },
+      { "id": "R3", "name": "capacity_constrained", "expr": "meeting_hours_per_week > 20", "rationale": "More than 20 meeting hours/week lowers study completion." },
+      { "id": "R4", "name": "healthy_focus",        "expr": "focus_hours_per_week >= 15", "rationale": "15+ focus hours/week supports steady progress." }
+    ]
+  },
+  "certifications": [
+    { "id": "AZ-204", "title": "Developing Solutions for Microsoft Azure",  "roles": ["Cloud Engineer"],                       "skills": ["API Development", "Azure Functions", "Storage", "Compute", "Security"], "recommended_hours": 20, "difficulty": "intermediate", "prerequisites": [] },
+    { "id": "AZ-400", "title": "Designing and Implementing DevOps Solutions","roles": ["DevOps Engineer"],                      "skills": ["CI/CD", "Monitoring", "GitHub Actions", "IaC", "Release Management"], "recommended_hours": 25, "difficulty": "advanced", "prerequisites": ["AZ-204"] },
+    { "id": "DP-203", "title": "Data Engineering on Microsoft Azure",        "roles": ["Data Engineer"],                        "skills": ["Data Storage", "Data Processing", "Stream Analytics", "Security & Monitoring"], "recommended_hours": 22, "difficulty": "intermediate", "prerequisites": [] },
+    { "id": "AZ-305", "title": "Designing Microsoft Azure Infrastructure Solutions", "roles": ["Solutions Architect", "Cloud Engineer"], "skills": ["Identity & Governance", "Data Storage Design", "Business Continuity", "Infrastructure"], "recommended_hours": 28, "difficulty": "advanced", "prerequisites": ["AZ-204"] }
+  ],
+  "advancement_paths": {
+    "AZ-204": "AZ-305",
+    "AZ-305": "AZ-400",
+    "DP-203": "DP-600",
+    "AZ-400": "AZ-305"
+  }
+}

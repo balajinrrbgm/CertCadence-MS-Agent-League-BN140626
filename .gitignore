@@ -1,0 +1,32 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Secrets — NEVER commit these ─────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+**/secrets/
+
+# ── Runtime artifacts ─────────────────────────────────────────────────────────
+*.log
+.runs/
+traces/*.jsonl
+!traces/.gitkeep
+dist/
+build/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/mcp.json
+!.vscode/extensions.json

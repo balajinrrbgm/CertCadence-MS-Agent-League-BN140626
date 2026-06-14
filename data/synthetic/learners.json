@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "description": "SYNTHETIC learner performance data for CertCadence. Fabricated identifiers only — no real people, no PII. For demonstration and evaluation only.",
+    "synthetic": true,
+    "generated_for": "Microsoft Agents League — Reasoning Agents track"
+  },
+  "learners": [
+    { "learner_id": "L-1001", "employee_id": "EMP-001", "team_id": "TEAM-A", "name": "Learner L-1001", "role": "Cloud Engineer",   "certification": "AZ-204", "practice_score_avg": 67, "hours_studied": 18, "exam_outcome": "Fail",        "skill_gaps": ["Azure Functions", "Storage"] },
+    { "learner_id": "L-1002", "employee_id": "EMP-002", "team_id": "TEAM-A", "name": "Learner L-1002", "role": "DevOps Engineer",  "certification": "AZ-400", "practice_score_avg": 82, "hours_studied": 24, "exam_outcome": "Pass",        "skill_gaps": [] },
+    { "learner_id": "L-1003", "employee_id": "EMP-003", "team_id": "TEAM-B", "name": "Learner L-1003", "role": "Data Engineer",    "certification": "DP-203", "practice_score_avg": 74, "hours_studied": 20, "exam_outcome": "Pass",        "skill_gaps": ["Stream Analytics"] },
+    { "learner_id": "L-1004", "employee_id": "EMP-004", "team_id": "TEAM-A", "name": "Learner L-1004", "role": "Cloud Engineer",   "certification": "AZ-204", "practice_score_avg": 58, "hours_studied": 9,  "exam_outcome": "Not Attempted", "skill_gaps": ["API Development", "Azure Functions", "Storage"] },
+    { "learner_id": "L-1005", "employee_id": "EMP-005", "team_id": "TEAM-B", "name": "Learner L-1005", "role": "DevOps Engineer",  "certification": "AZ-400", "practice_score_avg": 71, "hours_studied": 16, "exam_outcome": "Not Attempted", "skill_gaps": ["Monitoring"] },
+    { "learner_id": "L-1006", "employee_id": "EMP-006", "team_id": "TEAM-B", "name": "Learner L-1006", "role": "Solutions Architect", "certification": "AZ-305", "practice_score_avg": 88, "hours_studied": 30, "exam_outcome": "Pass",     "skill_gaps": [] },
+    { "learner_id": "L-1007", "employee_id": "EMP-007", "team_id": "TEAM-C", "name": "Learner L-1007", "role": "Data Engineer",    "certification": "DP-203", "practice_score_avg": 49, "hours_studied": 6,  "exam_outcome": "Not Attempted", "skill_gaps": ["Data Storage", "Data Processing", "Stream Analytics"] },
+    { "learner_id": "L-1008", "employee_id": "EMP-008", "team_id": "TEAM-C", "name": "Learner L-1008", "role": "Cloud Engineer",   "certification": "AZ-204", "practice_score_avg": 79, "hours_studied": 22, "exam_outcome": "Pass",        "skill_gaps": [] }
+  ]
+}

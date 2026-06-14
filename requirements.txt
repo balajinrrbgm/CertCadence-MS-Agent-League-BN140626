@@ -1,0 +1,24 @@
+# ── CertCadence runtime dependencies ───────────────────────────────────────
+# The app runs FULLY OFFLINE with just these lightweight deps (no Azure keys
+# required). The Azure / Foundry packages below are OPTIONAL — install them to
+# enable LIVE Foundry IQ retrieval and a real Foundry-hosted model. The code
+# imports them lazily, so their absence never breaks the offline demo.
+
+# Core web + data (required)
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-dotenv==1.0.1
+httpx==0.28.1
+rich==13.9.4
+
+# MCP server (exposes CertCadence tools to GitHub Copilot / Copilot CLI)
+mcp==1.2.0
+
+# ── OPTIONAL: live Microsoft Foundry integration ───────────────────────────
+# Uncomment (or `pip install -r requirements-azure.txt`) to go live.
+# azure-ai-projects==1.0.0b7
+# azure-ai-agents==1.0.0
+# azure-identity==1.19.0
+# azure-search-documents==11.6.0b8
+# azure-monitor-opentelemetry==1.6.5

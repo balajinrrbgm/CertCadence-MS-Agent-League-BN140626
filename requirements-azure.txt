@@ -1,0 +1,12 @@
+# ── Optional: enable LIVE Microsoft Foundry + Azure AI Search integration ───
+# Install with:  pip install -r requirements-azure.txt
+# CertCadence auto-detects these and switches from offline fallback to live
+# Foundry IQ agentic retrieval + a Foundry-hosted model when AZURE_* env vars
+# are also set. Without them the app still runs end-to-end in offline mode.
+
+azure-ai-projects==1.0.0b7
+azure-ai-agents==1.0.0
+azure-identity==1.19.0
+azure-search-documents==11.6.0b8
+azure-monitor-opentelemetry==1.6.5
+opentelemetry-sdk==1.29.0
